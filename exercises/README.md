@@ -9,12 +9,13 @@ exercícios.
 
 Execute os comandos a seguir.
 
+```
 $ mkdir exercicios
 $ cd exercicios
 $ npm install typescript --save-dev
 $ npm install ts-node --save-dev
 $ npx tsc --init
-
+```
 Dentro desta pasta _exercicios_ , salve cada exercício em um arquivo separado com nomes como
 _exercicio1a.ts_ , _exercicio3b.ts_ etc.
 
